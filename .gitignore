@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+env/
+
+# MLflow database (large, runtime artifact)
+mlflow.db
+mlruns/
+
+# Temporary / OS files
+.DS_Store
+Thumbs.db
+*.log
